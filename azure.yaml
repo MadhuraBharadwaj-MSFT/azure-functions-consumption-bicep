@@ -1,0 +1,8 @@
+name: cv1-greeting-func
+metadata:
+  template: azd-func-node-greeting
+services:
+  api:
+    project: ./src
+    host: function
+    language: js

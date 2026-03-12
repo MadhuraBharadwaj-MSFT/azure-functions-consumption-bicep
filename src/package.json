@@ -1,0 +1,12 @@
+{
+  "name": "cv1-greeting-func",
+  "version": "1.0.0",
+  "description": "Azure Function App - Greeting HTTP Trigger (Consumption V1)",
+  "main": "src/functions/*.js",
+  "scripts": {
+    "start": "func start"
+  },
+  "dependencies": {
+    "@azure/functions": "^4.0.0"
+  }
+}

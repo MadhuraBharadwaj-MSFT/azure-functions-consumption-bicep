@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# azd environment
+.azure/
+
+# Local Azure Functions settings
+local.settings.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
